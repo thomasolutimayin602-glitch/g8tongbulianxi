@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2025人教版《义务教育教科书 同步练习 日语 八年级》全册 1:1 高清互动听力详解与打印中心</title>
+  <style>
+    
+@font-face {
+  font-family: 'PEPSansJP';
+  src: url('PEPSansJP-Regular.woff2') format('woff2');
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PEPSansJP';
+  src: url('PEPSansJP-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PEPSansSC';
+  src: url('PEPSansSC-Regular.woff2') format('woff2');
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PEPSansSC';
+  src: url('PEPSansSC-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PEPSerifSC';
+  src: url('PEPSerifSC-Bold.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+    
+/* Global Full-Book Vercel Site Navigation Bar & Search Modal */
+.site-global-nav {
+  background: #0f2438;
+  color: #e2e8f0;
+  padding: 6px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.14);
+  font-size: 12.5px;
+}
+.site-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+.site-nav-link {
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 4px 9px;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background 0.14s, color 0.14s;
+  white-space: nowrap;
+}
+.site-nav-link:hover {
+  background: rgba(255,255,255,0.14);
+  color: #ffffff;
+}
+.site-nav-link.current {
+  background: #e5dc8c;
+  color: #0f172a;
+  font-weight: 800;
+}
+.site-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.site-search-trigger, .site-pdf-link {
+  background: rgba(255,255,255,0.12);
+  color: #f8fafc;
+  border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 5px;
+  padding: 3.5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+.site-search-trigger:hover, .site-pdf-link:hover {
+  background: rgba(255,255,255,0.22);
+}
+.kbd-hint {
+  background: rgba(15,23,42,0.55);
+  border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 3px;
+  padding: 0 5px;
+  font-size: 10.5px;
+  color: #cbd5e1;
+}
+
+.chapter-pager-bar {
+  width: var(--sheet-width, 226mm);
+  max-width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 6px;
+  padding: 14px 18px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(15,23,42,0.12);
+}
+.pager-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: #f0f9ff;
+  border: 1px solid #7dd3fc;
+  color: #0c4a6e;
+  font-weight: 700;
+  font-size: 13.5px;
+  text-decoration: none;
+  transition: all 0.14s;
+}
+.pager-link:hover {
+  background: #e0f2fe;
+  border-color: #0284c7;
+}
+.a4-sheet.hash-target-flash {
+  outline: 3px solid #0284c7;
+  outline-offset: 3px;
+}
+
+/* Global Search Modal */
+.gsearch-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(15,23,42,0.62);
+  backdrop-filter: blur(3px);
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 56px 14px 24px;
+}
+.gsearch-backdrop.open { display: flex; }
+.gsearch-dialog {
+  width: 100%;
+  max-width: 680px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 90px);
+}
+.gsearch-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+.gsearch-input {
+  flex: 1;
+  border: 1.5px solid #94a3b8;
+  border-radius: 7px;
+  padding: 8px 12px;
+  font-size: 14.5px;
+  font-family: inherit;
+  outline: none;
+}
+.gsearch-input:focus {
+  border-color: #0284c7;
+  box-shadow: 0 0 0 3px rgba(2,132,199,0.15);
+}
+.gsearch-close {
+  background: #e2e8f0;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #334155;
+  cursor: pointer;
+}
+.gsearch-results {
+  overflow-y: auto;
+  padding: 10px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.gsearch-item {
+  display: block;
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #0f172a;
+  background: #ffffff;
+  transition: border-color 0.12s, background 0.12s;
+}
+.gsearch-item:hover {
+  border-color: #0284c7;
+  background: #f0f9ff;
+}
+.gsearch-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #0369a1;
+  margin-bottom: 4px;
+}
+.gsearch-snippet {
+  font-size: 12.8px;
+  color: #334155;
+  line-height: 1.55;
+}
+.gsearch-snippet mark {
+  background: #fef08a;
+  color: #0f172a;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+@media print {
+  .site-global-nav, .chapter-pager-bar, .gsearch-backdrop {
+    display: none !important;
+  }
+}
+
+    :root {
+      --pep-blue: #0369a1;
+      --pep-dark: #0f2438;
+      --gold: #e5dc8c;
+      --gold-deep: #c5ab31;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'PEPSansSC', 'PEPSansJP', 'PingFang SC', 'Microsoft YaHei UI', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0f2438 0%, #173e5e 54%, #245f78 100%);
+      color: #ffffff;
+      padding: 36px 20px 42px;
+      border-bottom: 4px solid var(--gold);
+    }
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    /* Authentic 2025 Grade 8 Warm Golden-Yellow + Sky-Blue Mini Vector Textbook Cover */
+    .mini-book-cover {
+      width: 220px;
+      height: 308px;
+      background: linear-gradient(180deg, #e5dc8c 0%, #dcd172 44%, #d1c256 66%, #589cb7 66%, #4d8fa9 100%);
+      border-radius: 10px;
+      box-shadow: 0 16px 36px rgba(0,0,0,0.4);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border: 2px solid rgba(255,255,255,0.42);
+      position: relative;
+      flex-shrink: 0;
+    }
+    .mc-stripes {
+      width: 100%;
+      height: 13px;
+      background: repeating-linear-gradient(-55deg, #5ca3ce, #5ca3ce 5px, #e5dc8c 5px, #e5dc8c 10px);
+      border-bottom: 2px solid #4c93be;
+    }
+    .mc-series {
+      margin-top: 10px;
+      font-family: 'PEPSerifSC', serif;
+      font-size: 11px;
+      font-weight: 700;
+      color: #0f172a;
+      letter-spacing: 1.5px;
+    }
+    .mc-bubble {
+      margin-top: 8px;
+      width: 82%;
+      background: #ffffff;
+      border: 3.5px solid #5aa1cc;
+      border-radius: 16px;
+      padding: 12px 10px 10px;
+      text-align: center;
+    }
+    .mc-t1 {
+      font-family: 'PEPSerifSC', serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: #c5ab31;
+      line-height: 1.15;
+    }
+    .mc-t2 {
+      font-family: 'PEPSerifSC', serif;
+      font-size: 19px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-top: 3px;
+    }
+    .mc-t3 {
+      font-size: 12px;
+      font-weight: 700;
+      color: #334155;
+      margin-top: 3px;
+    }
+    .mc-art {
+      margin-top: 10px;
+      width: 84%;
+      flex: 1;
+      margin-bottom: 12px;
+      border: 3px solid #5aa1cc;
+      border-radius: 6px;
+      background: linear-gradient(180deg, #d6e8f8 0%, #eef6fc 66%, #e8d3b9 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #0f172a;
+      padding: 8px;
+      text-align: center;
+    }
+    .mc-kana {
+      font-family: 'PEPSansJP', sans-serif;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #0369a1;
+      margin-bottom: 4px;
+    }
+    .mc-pub {
+      font-family: 'PEPSerifSC', serif;
+      font-size: 11px;
+      font-weight: 700;
+      color: #1e293b;
+    }
+
+    .hero-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .hero-pill {
+      background: rgba(229,220,140,0.2);
+      border: 1px solid rgba(229,220,140,0.65);
+      color: #fef9c3;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-family: 'PEPSerifSC', 'PEPSansSC', sans-serif;
+      font-size: 28px;
+      line-height: 1.28;
+    }
+    .hero-sub {
+      margin: 0 0 18px;
+      color: #cbd5e1;
+      font-size: 14.5px;
+      max-width: 790px;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .cta-main {
+      background: var(--gold);
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.22);
+    }
+    .cta-main:hover { filter: brightness(1.05); }
+    .cta-sec {
+      background: rgba(255,255,255,0.13);
+      color: #ffffff;
+      border: 1px solid rgba(255,255,255,0.3);
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+    .cta-sec:hover { background: rgba(255,255,255,0.22); }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 26px 16px 60px;
+    }
+
+    .home-search-card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: 0 4px 18px rgba(15,23,42,0.07);
+      margin-bottom: 26px;
+      border: 1px solid #cbd5e1;
+    }
+    .home-search-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .home-search-input {
+      flex: 1;
+      border: 1.5px solid #94a3b8;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 15px;
+      font-family: inherit;
+      outline: none;
+    }
+    .home-search-input:focus {
+      border-color: #0284c7;
+      box-shadow: 0 0 0 3px rgba(2,132,199,0.14);
+    }
+    #home-search-results {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+
+    .sec-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 28px 0 14px;
+    }
+    .sec-heading h2 {
+      margin: 0;
+      font-size: 20px;
+      color: #0f172a;
+      font-family: 'PEPSerifSC', 'PEPSansSC', sans-serif;
+    }
+    .sec-heading span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .mod-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(345px, 1fr));
+      gap: 18px;
+    }
+    .mod-card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 18px 20px;
+      border-top: 5px solid var(--mod-accent, #0369a1);
+      box-shadow: 0 4px 16px rgba(15,23,42,0.07);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 11px;
+    }
+    .mod-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .mod-badge {
+      background: var(--mod-accent, #0369a1);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 5px;
+    }
+    .mod-pages {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .mod-title {
+      margin: 0;
+      font-size: 18.5px;
+      font-family: 'PEPSerifSC', 'PEPSansJP', sans-serif;
+    }
+    .mod-title a {
+      color: #0f172a;
+      text-decoration: none;
+    }
+    .mod-title a:hover { color: var(--mod-accent); }
+    .mod-desc {
+      margin: 0;
+      font-size: 13.2px;
+      color: #334155;
+      line-height: 1.58;
+    }
+    .mod-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12.2px;
+      color: #0369a1;
+      background: #f8fafc;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+    .lesson-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .lesson-chip {
+      font-family: 'PEPSansJP', 'PEPSansSC', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      color: #1e293b;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 3px 8px;
+      text-decoration: none;
+      transition: all 0.12s;
+    }
+    .lesson-chip:hover {
+      background: #e0f2fe;
+      border-color: #0284c7;
+      color: #0369a1;
+    }
+    .mod-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .btn-primary {
+      flex: 1;
+      text-align: center;
+      background: var(--mod-accent, #0369a1);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 7px;
+      font-size: 13.2px;
+      font-weight: 700;
+    }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .btn-outline {
+      text-align: center;
+      background: #f8fafc;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .btn-outline:hover { background: #e2e8f0; }
+
+    .pdf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 10px;
+    }
+    .pdf-dl-pill {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 11px 14px;
+      text-decoration: none;
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      transition: border-color 0.14s, background 0.14s;
+    }
+    .pdf-dl-pill:hover {
+      border-color: #0284c7;
+      background: #f0f9ff;
+    }
+    .pdf-dl-pill.full {
+      grid-column: 1 / -1;
+      background: linear-gradient(90deg, #fefce8 0%, #f0f9ff 100%);
+      border: 1.5px solid #0284c7;
+    }
+    .pdf-dl-pill span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .toc-mod-group {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+      border: 1px solid #e2e8f0;
+    }
+    .toc-mod-hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .toc-mod-hdr h3 {
+      margin: 0;
+      font-size: 15.5px;
+      color: #1e293b;
+    }
+    .toc-mod-hdr small {
+      font-weight: 600;
+      color: #64748b;
+      margin-left: 6px;
+    }
+    .toc-open-link {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #0369a1;
+      text-decoration: none;
+    }
+    .toc-chip-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 6px;
+    }
+    .toc-page-chip {
+      display: flex;
+      flex-direction: column;
+      padding: 5px 8px;
+      border-radius: 6px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      text-decoration: none;
+      color: #0f172a;
+      transition: all 0.12s;
+    }
+    .toc-page-chip:hover {
+      background: #f0f9ff;
+      border-color: #0284c7;
+    }
+    .toc-chip-lbl {
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .toc-chip-unit {
+      font-size: 11px;
+      color: #64748b;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .site-footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: #64748b;
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid #cbd5e1;
+    }
+
+    @media (max-width: 760px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+      }
+      .hero-badge-row, .hero-cta-row { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  
+  <nav class="site-global-nav" aria-label="全册单元切换导航">
+    <div class="site-nav-links"><a href="index.html" class="site-nav-link current">🏠 全册总目录</a><a href="intro.html" class="site-nav-link">封面与目录</a><a href="unit1.html" class="site-nav-link">第一单元</a><a href="unit2.html" class="site-nav-link">第二单元</a><a href="midterm.html" class="site-nav-link">上册综合卷</a><a href="unit3.html" class="site-nav-link">第三单元</a><a href="unit4.html" class="site-nav-link">第四单元</a><a href="final.html" class="site-nav-link">下册综合卷</a></div>
+    <div class="site-nav-right">
+      <button type="button" class="site-search-trigger" onclick="openGlobalSearch()">
+        🔍 全书检索 <span class="kbd-hint">Ctrl+K</span>
+      </button>
+      <a class="site-pdf-link" href="pep-jp8-full-172p-blank.pdf" target="_blank" rel="noopener">📥 本册空白打印PDF</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="mini-book-cover" aria-hidden="true">
+        <div class="mc-stripes"></div>
+        <div class="mc-series">义务教育教科书</div>
+        <div class="mc-bubble">
+          <div class="mc-t1">同步练习</div>
+          <div class="mc-t2">日　语</div>
+          <div class="mc-t3">八年级 · 全一册</div>
+        </div>
+        <div class="mc-art">
+          <div class="mc-kana">多彩な体験 · 日本語</div>
+          <div style="font-size:11.5px;color:#334155;margin-bottom:6px;">1:1 矢量精排 · 听力点播<br>语境振假名 · 语法精讲</div>
+          <div class="mc-pub">人民教育出版社</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="hero-badge-row">
+          <span class="hero-pill">2025 人教版新教材（八年级）</span>
+          <span class="hero-pill">全书 172 页 1:1 矢量 A4</span>
+          <span class="hero-pill">19,628 处语境消歧振假名</span>
+          <span class="hero-pill">60 段原声听力即点即播</span>
+          <span class="hero-pill">354 组全题答案与语法精讲</span>
+        </div>
+        <h1>《义务教育教科书 同步练习 日语 八年级》全册互动学习与打印平台</h1>
+        <p class="hero-sub">
+          全书封面、扉页、版权页、前言、总目录及第一单元至第四单元（第 1 課—第 12 課）、上下两套期末综合练习（P1–P166 共 172 个标准 A4 页面）100% 原文矢量重排，严格校勘书后附录1参考答案与附录2录音文字资料。内置 <code>.woff2</code> 高清教科书黑体字库，支持<strong>一键切换上下文语境振假名（あ 振假名：开/关）</strong>、<strong>100% / 112% / 125% 无损字号缩放</strong>、<strong>原声听力倍速点播</strong>及<strong>原生 CID TrueType 空白练习册 PDF 打印</strong>。
+        </p>
+        <div class="hero-cta-row">
+          <a class="cta-main" href="unit1.html">🚀 从第一单元第 1 課开始学习 (P1)</a>
+          <a class="cta-sec" href="pep-jp8-full-172p-blank.pdf" target="_blank" rel="noopener">📥 下载全册 172 页空白打印版 PDF</a>
+          <button type="button" class="cta-sec" onclick="document.getElementById('home-search-input').focus()">🔍 全书检索 (Ctrl+K)</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="home-search-card" aria-label="全书实时检索">
+      <div class="home-search-row">
+        <span style="font-size:18px;">🔍</span>
+        <input type="search" id="home-search-input" class="home-search-input" placeholder="检索全书 172 页：输入日语汉字（如：夏休み / 自然環境）、假名（如：ウイルス / マナー）、语法点（如：授受 / 比較 / 条件）或页码（如：P38）..." oninput="renderSearchList(this.value, 'home-search-results', 30)">
+      </div>
+      <div id="home-search-results"></div>
+    </section>
+
+    <div class="sec-heading">
+      <h2>📚 全册七大模块书架（封面导读 + 第一至第四单元 + 两套期末综合练习）</h2>
+      <span>点击任意模块进入互动听力详解版，或直接点击课次标签跳至对应页码</span>
+    </div>
+    <section class="mod-grid">
+      
+        <article class="mod-card" style="--mod-accent:#9a7b1c">
+          <div class="mod-card-top">
+            <span class="mod-badge">封面与导读</span>
+            <span class="mod-pages">封面—目录2（6页）</span>
+          </div>
+          <h2 class="mod-title"><a href="intro.html">封面与全书导读</a></h2>
+          <p class="mod-desc">2025年8月第1版《义务教育教科书 同步练习 日语 八年级》（ISBN 978-7-107-40268-5）矢量重绘封面、扉页、CIP版权页、编写前言及全书 1—12 课与附录总目录。</p>
+          <div class="mod-metrics">
+            <span>あ 语境振假名 <strong>27</strong> 处</span>
+            <span>📑 矢量封面 · 版权 · 总目录</span>
+            <span>🧭 全书 1—12 课导航</span>
+          </div>
+          <div class="lesson-chips"><a class="lesson-chip" href="intro.html#sheet-cover">封面</a><a class="lesson-chip" href="intro.html#sheet-title-page">扉页</a><a class="lesson-chip" href="intro.html#sheet-copyright">版权页</a><a class="lesson-chip" href="intro.html#sheet-preface">前言</a><a class="lesson-chip" href="intro.html#sheet-toc-1">总目录 (1)</a><a class="lesson-chip" href="intro.html#sheet-toc-2">总目录 (2)</a></div>
+          <div class="mod-actions">
+            <a class="btn-primary" href="intro.html">📖 进入互动阅读与详解</a>
+            <a class="btn-outline" href="pep-jp8-00-frontmatter-blank.pdf" target="_blank" rel="noopener">📄 空白打印 PDF</a>
+          </div>
+        </article>
+        <article class="mod-card" style="--mod-accent:#0369a1">
+          <div class="mod-card-top">
+            <span class="mod-badge">第一单元</span>
+            <span class="mod-pages">P1–P37（37页）</span>
+          </div>
+          <h2 class="mod-title"><a href="unit1.html">第一单元　多彩体验</a></h2>
+          <p class="mod-desc">暑假回忆与经历体验（～たことがあります）、饮食文化与比较表达（～より／～ほど／一番）、社团活动与目标愿望表达，含全单元 14 段听力与跟读示范。</p>
+          <div class="mod-metrics">
+            <span>あ 语境振假名 <strong>4,334</strong> 处</span>
+            <span>🔊 原声听力 <strong>14</strong> 段</span>
+            <span>💡 答案与精讲 <strong>76</strong> 组</span>
+          </div>
+          <div class="lesson-chips"><a class="lesson-chip" href="unit1.html#sheet-p1">第1課 夏休みの思い出</a><a class="lesson-chip" href="unit1.html#sheet-p11">第2課 さまざまな食べ物</a><a class="lesson-chip" href="unit1.html#sheet-p22">第3課 多彩な部活動</a><a class="lesson-chip" href="unit1.html#sheet-p32">第一单元练习</a></div>
+          <div class="mod-actions">
+            <a class="btn-primary" href="unit1.html">📖 进入互动阅读与详解</a>
+            <a class="btn-outline" href="pep-jp8-01-unit1-blank.pdf" target="_blank" rel="noopener">📄 空白打印 PDF</a>
+          </div>
+        </article>
+        <article class="mod-card" style="--mod-accent:#0f766e">
+          <div class="mod-card-top">
+            <span class="mod-badge">第二单元</span>
+            <span class="mod-pages">P38–P73（36页）</span>
+          </div>
+          <h2 class="mod-title"><a href="unit2.html">第二单元　文化传承</a></h2>
+          <p class="mod-desc">日常观察与状态变化、汉字魅力与原因理由（～から／～ので）、喜爱的历史人物与引用传闻思考（～と思います／～と言いました）。</p>
+          <div class="mod-metrics">
+            <span>あ 语境振假名 <strong>4,605</strong> 处</span>
+            <span>🔊 原声听力 <strong>14</strong> 段</span>
+            <span>💡 答案与精讲 <strong>79</strong> 组</span>
+          </div>
+          <div class="lesson-chips"><a class="lesson-chip" href="unit2.html#sheet-p38">第4課 小さな発見</a><a class="lesson-chip" href="unit2.html#sheet-p48">第5課 すてきな漢字</a><a class="lesson-chip" href="unit2.html#sheet-p58">第6課 好きな歴史人物</a><a class="lesson-chip" href="unit2.html#sheet-p68">第二单元练习</a></div>
+          <div class="mod-actions">
+            <a class="btn-primary" href="unit2.html">📖 进入互动阅读与详解</a>
+            <a class="btn-outline" href="pep-jp8-02-unit2-blank.pdf" target="_blank" rel="noopener">📄 空白打印 PDF</a>
+          </div>
+        </article>
+        <article class="mod-card" style="--mod-accent:#b45309">
+          <div class="mod-card-top">
+            <span class="mod-badge">阶段综合卷（上）</span>
+            <span class="mod-pages">P74–P81（8页）</span>
+          </div>
+          <h2 class="mod-title"><a href="midterm.html">期末练习（第 1 課—第 6 課）</a></h2>
+          <p class="mod-desc">覆盖第一单元至第二单元（第1課—第6課）的阶段综合标准检测试卷，含原声听力点播、完形阅读精析与日语原稿纸高分写作范文。</p>
+          <div class="mod-metrics">
+            <span>あ 语境振假名 <strong>866</strong> 处</span>
+            <span>🔊 原声听力 <strong>2</strong> 段</span>
+            <span>💡 答案与精讲 <strong>16</strong> 组</span>
+          </div>
+          <div class="lesson-chips"><a class="lesson-chip" href="midterm.html#sheet-p74">一/二、听力理解</a><a class="lesson-chip" href="midterm.html#sheet-p75">三/四、词汇与助词</a><a class="lesson-chip" href="midterm.html#sheet-p76">五、单项选择</a><a class="lesson-chip" href="midterm.html#sheet-p78">六/七、词形与阅读</a><a class="lesson-chip" href="midterm.html#sheet-p81">九、写作（原稿纸）</a></div>
+          <div class="mod-actions">
+            <a class="btn-primary" href="midterm.html">📖 进入互动阅读与详解</a>
+            <a class="btn-outline" href="pep-jp8-03-midterm-blank.pdf" target="_blank" rel="noopener">📄 空白打印 PDF</a>
+          </div>
+        </article>
+        <article class="mod-card" style="--mod-accent:#4338ca">
+          <div class="mod-card-top">
+            <span class="mod-badge">第三单元</span>
+            <span class="mod-pages">P82–P120（39页）</span>
+          </div>
+          <h2 class="mod-title"><a href="unit3.html">第三单元　责任担当</a></h2>
+          <p class="mod-desc">校园礼仪规则与义务许可、社会实践活动与授受表达（あげる／もらう／くれる）、社区建设与连体修饰从句综合运用。</p>
+          <div class="mod-metrics">
+            <span>あ 语境振假名 <strong>4,519</strong> 处</span>
+            <span>🔊 原声听力 <strong>14</strong> 段</span>
+            <span>💡 答案与精讲 <strong>84</strong> 组</span>
+          </div>
+          <div class="lesson-chips"><a class="lesson-chip" href="unit3.html#sheet-p82">第7課 学校生活のマナー</a><a class="lesson-chip" href="unit3.html#sheet-p93">第8課 充実した実践活動</a><a class="lesson-chip" href="unit3.html#sheet-p104">第9課 わたしたちの町</a><a class="lesson-chip" href="unit3.html#sheet-p114">第三单元练习</a></div>
+          <div class="mod-actions">
+            <a class="btn-primary" href="unit3.html">📖 进入互动阅读与详解</a>
+            <a class="btn-outline" href="pep-jp8-04-unit3-blank.pdf" target="_blank" rel="noopener">📄 空白打印 PDF</a>
+          </div>
+        </article>
+        <article class="mod-card" style="--mod-accent:#2f6b48">
+          <div class="mod-card-top">
+            <span class="mod-badge">第四单元</span>
+            <span class="mod-pages">P121–P158（38页）</span>
+          </div>
+          <h2 class="mod-title"><a href="unit4.html">第四单元　人与自然</a></h2>
+          <p class="mod-desc">病毒感染预防与健康建议（～たほうがいい／～ないでください）、外来物种生态安全、自然环境保护与假定条件句式综合精讲。</p>
+          <div class="mod-metrics">
+            <span>あ 语境振假名 <strong>4,436</strong> 处</span>
+            <span>🔊 原声听力 <strong>14</strong> 段</span>
+            <span>💡 答案与精讲 <strong>84</strong> 组</span>
+          </div>
+          <div class="lesson-chips"><a class="lesson-chip" href="unit4.html#sheet-p121">第10課 ウイルス感染の予防</a><a class="lesson-chip" href="unit4.html#sheet-p132">第11課 危ない「来客」</a><a class="lesson-chip" href="unit4.html#sheet-p142">第12課 自然環境とわたしたちの生活</a><a class="lesson-chip" href="unit4.html#sheet-p152">第四单元练习</a></div>
+          <div class="mod-actions">
+            <a class="btn-primary" href="unit4.html">📖 进入互动阅读与详解</a>
+            <a class="btn-outline" href="pep-jp8-05-unit4-blank.pdf" target="_blank" rel="noopener">📄 空白打印 PDF</a>
+          </div>
+        </article>
+        <article class="mod-card" style="--mod-accent:#be185d">
+          <div class="mod-card-top">
+            <span class="mod-badge">阶段综合卷（下）</span>
+            <span class="mod-pages">P159–P166（8页）</span>
+          </div>
+          <h2 class="mod-title"><a href="final.html">期末练习（第 7 課—第 12 課）</a></h2>
+          <p class="mod-desc">覆盖第三单元至第四单元（第7課—第12課）的学年期末综合检测试卷，含原声听力、敬体简体及复合句式综合解析与原稿纸写作范文。</p>
+          <div class="mod-metrics">
+            <span>あ 语境振假名 <strong>841</strong> 处</span>
+            <span>🔊 原声听力 <strong>2</strong> 段</span>
+            <span>💡 答案与精讲 <strong>15</strong> 组</span>
+          </div>
+          <div class="lesson-chips"><a class="lesson-chip" href="final.html#sheet-p159">一/二、听力理解</a><a class="lesson-chip" href="final.html#sheet-p160">三/四、词汇与助词</a><a class="lesson-chip" href="final.html#sheet-p161">五、单项选择</a><a class="lesson-chip" href="final.html#sheet-p163">六/七、词形与阅读</a><a class="lesson-chip" href="final.html#sheet-p166">九、写作（原稿纸）</a></div>
+          <div class="mod-actions">
+            <a class="btn-primary" href="final.html">📖 进入互动阅读与详解</a>
+            <a class="btn-outline" href="pep-jp8-06-final-blank.pdf" target="_blank" rel="noopener">📄 空白打印 PDF</a>
+          </div>
+        </article>
+    </section>
+
+    <div class="sec-heading" id="pdf-center">
+      <h2>🖨️ 1:1 A4 高清空白打印版 PDF 下载中心</h2>
+      <span>100% 原生 CID TrueType 矢量内嵌字库 · 含章节分级书签 · 已彻底清除手写作答与批改痕迹</span>
+    </div>
+    <section class="pdf-grid">
+      <a class="pdf-dl-pill full" href="pep-jp8-full-172p-blank.pdf" target="_blank" rel="noopener"><strong>📘 全册完整合订空白打印版 PDF（封面—P166 共 172 页 · 含全书 14 级章节书签）</strong><span>原生 CID TrueType 矢量字库 · 零手写痕迹 · 直接双面 A4 打印</span></a><a class="pdf-dl-pill" href="pep-jp8-00-frontmatter-blank.pdf" target="_blank" rel="noopener"><strong>📄 封面与全书导读</strong><span>封面—目录2（6页） · 空白打印版 PDF</span></a><a class="pdf-dl-pill" href="pep-jp8-01-unit1-blank.pdf" target="_blank" rel="noopener"><strong>📄 第一单元　多彩体验</strong><span>P1–P37（37页） · 空白打印版 PDF</span></a><a class="pdf-dl-pill" href="pep-jp8-02-unit2-blank.pdf" target="_blank" rel="noopener"><strong>📄 第二单元　文化传承</strong><span>P38–P73（36页） · 空白打印版 PDF</span></a><a class="pdf-dl-pill" href="pep-jp8-03-midterm-blank.pdf" target="_blank" rel="noopener"><strong>📄 期末练习（第 1 課—第 6 課）</strong><span>P74–P81（8页） · 空白打印版 PDF</span></a><a class="pdf-dl-pill" href="pep-jp8-04-unit3-blank.pdf" target="_blank" rel="noopener"><strong>📄 第三单元　责任担当</strong><span>P82–P120（39页） · 空白打印版 PDF</span></a><a class="pdf-dl-pill" href="pep-jp8-05-unit4-blank.pdf" target="_blank" rel="noopener"><strong>📄 第四单元　人与自然</strong><span>P121–P158（38页） · 空白打印版 PDF</span></a><a class="pdf-dl-pill" href="pep-jp8-06-final-blank.pdf" target="_blank" rel="noopener"><strong>📄 期末练习（第 7 課—第 12 課）</strong><span>P159–P166（8页） · 空白打印版 PDF</span></a>
+    </section>
+
+    <div class="sec-heading" id="full-toc">
+      <h2>🧭 全书 172 页逐页总目录（封面—P166 一键直达）</h2>
+      <span>在任意阅读页内也可按键盘 ← / → 逐页翻阅，或按 Ctrl+K 随时唤出全书检索</span>
+    </div>
+    <section>
+      
+        <div class="toc-mod-group">
+          <div class="toc-mod-hdr">
+            <h3>封面与全书导读 <small>封面—目录2（6页）</small></h3>
+            <a href="intro.html" class="toc-open-link">打开整册连读 →</a>
+          </div>
+          <div class="toc-chip-grid"><a class="toc-page-chip" href="intro.html#sheet-cover"><span class="toc-chip-lbl">封面</span><span class="toc-chip-unit">封面与前言目录</span></a><a class="toc-page-chip" href="intro.html#sheet-title-page"><span class="toc-chip-lbl">扉页</span><span class="toc-chip-unit">封面与前言目录</span></a><a class="toc-page-chip" href="intro.html#sheet-copyright"><span class="toc-chip-lbl">版权页</span><span class="toc-chip-unit">封面与前言目录</span></a><a class="toc-page-chip" href="intro.html#sheet-preface"><span class="toc-chip-lbl">前言</span><span class="toc-chip-unit">封面与前言目录</span></a><a class="toc-page-chip" href="intro.html#sheet-toc-1"><span class="toc-chip-lbl">目录 (1)</span><span class="toc-chip-unit">封面与前言目录</span></a><a class="toc-page-chip" href="intro.html#sheet-toc-2"><span class="toc-chip-lbl">目录 (2)</span><span class="toc-chip-unit">封面与前言目录</span></a></div>
+        </div>
+        <div class="toc-mod-group">
+          <div class="toc-mod-hdr">
+            <h3>第一单元　多彩体验 <small>P1–P37（37页）</small></h3>
+            <a href="unit1.html" class="toc-open-link">打开整册连读 →</a>
+          </div>
+          <div class="toc-chip-grid"><a class="toc-page-chip" href="unit1.html#sheet-p1"><span class="toc-chip-lbl">P1 第1課</span><span class="toc-chip-unit">第一单元 第1課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p2"><span class="toc-chip-lbl">P2 第1課</span><span class="toc-chip-unit">第一单元 第1課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p3"><span class="toc-chip-lbl">P3 第1課</span><span class="toc-chip-unit">第一单元 第1課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p4"><span class="toc-chip-lbl">P4 第1課</span><span class="toc-chip-unit">第一单元 第1課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p5"><span class="toc-chip-lbl">P5 第1課</span><span class="toc-chip-unit">第一单元 第1課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p6"><span class="toc-chip-lbl">P6 第1課</span><span class="toc-chip-unit">第一单元 第1課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p7"><span class="toc-chip-lbl">P7 第1課</span><span class="toc-chip-unit">第一单元 第1課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p8"><span class="toc-chip-lbl">P8 第1課</span><span class="toc-chip-unit">第一单元 第1課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p9"><span class="toc-chip-lbl">P9 第1課</span><span class="toc-chip-unit">第一单元 第1課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p10"><span class="toc-chip-lbl">P10 第1課</span><span class="toc-chip-unit">第一单元 第1課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p11"><span class="toc-chip-lbl">P11 第2課</span><span class="toc-chip-unit">第一单元 第2課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p12"><span class="toc-chip-lbl">P12 第2課</span><span class="toc-chip-unit">第一单元 第2課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p13"><span class="toc-chip-lbl">P13 第2課</span><span class="toc-chip-unit">第一单元 第2課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p14"><span class="toc-chip-lbl">P14 第2課(听力)</span><span class="toc-chip-unit">第一单元 第2課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p15"><span class="toc-chip-lbl">P15 第2課(听力)</span><span class="toc-chip-unit">第一单元 第2課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p16"><span class="toc-chip-lbl">P16 第2課</span><span class="toc-chip-unit">第一单元 第2課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p17"><span class="toc-chip-lbl">P17 第2課(阅读)</span><span class="toc-chip-unit">第一单元 第2課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p18"><span class="toc-chip-lbl">P18 第2課(阅读)</span><span class="toc-chip-unit">第一单元 第2課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p19"><span class="toc-chip-lbl">P19 第2課(阅读)</span><span class="toc-chip-unit">第一单元 第2課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p20"><span class="toc-chip-lbl">P20 第2課(写作)</span><span class="toc-chip-unit">第一单元 第2課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p21"><span class="toc-chip-lbl">P21 第2課(听说)</span><span class="toc-chip-unit">第一单元 第2課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p22"><span class="toc-chip-lbl">P22 第3課</span><span class="toc-chip-unit">第一单元 第3課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p23"><span class="toc-chip-lbl">P23 第3課</span><span class="toc-chip-unit">第一单元 第3課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p24"><span class="toc-chip-lbl">P24 第3課</span><span class="toc-chip-unit">第一单元 第3課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p25"><span class="toc-chip-lbl">P25 第3課(听力)</span><span class="toc-chip-unit">第一单元 第3課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p26"><span class="toc-chip-lbl">P26 第3課(听力)</span><span class="toc-chip-unit">第一单元 第3課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p27"><span class="toc-chip-lbl">P27 第3課</span><span class="toc-chip-unit">第一单元 第3課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p28"><span class="toc-chip-lbl">P28 第3課(阅读)</span><span class="toc-chip-unit">第一单元 第3課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p29"><span class="toc-chip-lbl">P29 第3課(阅读)</span><span class="toc-chip-unit">第一单元 第3課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p30"><span class="toc-chip-lbl">P30 第3課(写作)</span><span class="toc-chip-unit">第一单元 第3課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p31"><span class="toc-chip-lbl">P31 第3課(听说)</span><span class="toc-chip-unit">第一单元 第3課</span></a><a class="toc-page-chip" href="unit1.html#sheet-p32"><span class="toc-chip-lbl">P32 单元练习</span><span class="toc-chip-unit">第一单元 单元练习</span></a><a class="toc-page-chip" href="unit1.html#sheet-p33"><span class="toc-chip-lbl">P33 单元练习</span><span class="toc-chip-unit">第一单元 单元练习</span></a><a class="toc-page-chip" href="unit1.html#sheet-p34"><span class="toc-chip-lbl">P34 单元练习</span><span class="toc-chip-unit">第一单元 单元练习</span></a><a class="toc-page-chip" href="unit1.html#sheet-p35"><span class="toc-chip-lbl">P35 单元练习</span><span class="toc-chip-unit">第一单元 单元练习</span></a><a class="toc-page-chip" href="unit1.html#sheet-p36"><span class="toc-chip-lbl">P36 单元练习</span><span class="toc-chip-unit">第一单元 单元练习</span></a><a class="toc-page-chip" href="unit1.html#sheet-p37"><span class="toc-chip-lbl">P37 单元练习</span><span class="toc-chip-unit">第一单元 单元练习</span></a></div>
+        </div>
+        <div class="toc-mod-group">
+          <div class="toc-mod-hdr">
+            <h3>第二单元　文化传承 <small>P38–P73（36页）</small></h3>
+            <a href="unit2.html" class="toc-open-link">打开整册连读 →</a>
+          </div>
+          <div class="toc-chip-grid"><a class="toc-page-chip" href="unit2.html#sheet-p38"><span class="toc-chip-lbl">P38 第4課</span><span class="toc-chip-unit">第二单元 第4課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p39"><span class="toc-chip-lbl">P39 第4課</span><span class="toc-chip-unit">第二单元 第4課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p40"><span class="toc-chip-lbl">P40 第4課</span><span class="toc-chip-unit">第二单元 第4課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p41"><span class="toc-chip-lbl">P41 第4課(听力)</span><span class="toc-chip-unit">第二单元 第4課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p42"><span class="toc-chip-lbl">P42 第4課(听力)</span><span class="toc-chip-unit">第二单元 第4課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p43"><span class="toc-chip-lbl">P43 第4課</span><span class="toc-chip-unit">第二单元 第4課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p44"><span class="toc-chip-lbl">P44 第4課(阅读一)</span><span class="toc-chip-unit">第二单元 第4課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p45"><span class="toc-chip-lbl">P45 第4課(阅读二)</span><span class="toc-chip-unit">第二单元 第4課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p46"><span class="toc-chip-lbl">P46 第4課(阅读写作)</span><span class="toc-chip-unit">第二单元 第4課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p47"><span class="toc-chip-lbl">P47 第4課(写作听说)</span><span class="toc-chip-unit">第二单元 第4課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p48"><span class="toc-chip-lbl">P48 第5課</span><span class="toc-chip-unit">第二单元 第5課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p49"><span class="toc-chip-lbl">P49 第5課</span><span class="toc-chip-unit">第二单元 第5課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p50"><span class="toc-chip-lbl">P50 第5課</span><span class="toc-chip-unit">第二单元 第5課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p51"><span class="toc-chip-lbl">P51 第5課(听力)</span><span class="toc-chip-unit">第二单元 第5課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p52"><span class="toc-chip-lbl">P52 第5課(听力)</span><span class="toc-chip-unit">第二单元 第5課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p53"><span class="toc-chip-lbl">P53 第5課</span><span class="toc-chip-unit">第二单元 第5課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p54"><span class="toc-chip-lbl">P54 第5課(阅读一)</span><span class="toc-chip-unit">第二单元 第5課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p55"><span class="toc-chip-lbl">P55 第5課(阅读二)</span><span class="toc-chip-unit">第二单元 第5課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p56"><span class="toc-chip-lbl">P56 第5課(阅读三)</span><span class="toc-chip-unit">第二单元 第5課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p57"><span class="toc-chip-lbl">P57 第5課(写作听说)</span><span class="toc-chip-unit">第二单元 第5課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p58"><span class="toc-chip-lbl">P58 第6課</span><span class="toc-chip-unit">第二单元 第6課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p59"><span class="toc-chip-lbl">P59 第6課</span><span class="toc-chip-unit">第二单元 第6課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p60"><span class="toc-chip-lbl">P60 第6課</span><span class="toc-chip-unit">第二单元 第6課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p61"><span class="toc-chip-lbl">P61 第6課(听力)</span><span class="toc-chip-unit">第二单元 第6課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p62"><span class="toc-chip-lbl">P62 第6課(听力)</span><span class="toc-chip-unit">第二单元 第6課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p63"><span class="toc-chip-lbl">P63 第6課</span><span class="toc-chip-unit">第二单元 第6課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p64"><span class="toc-chip-lbl">P64 第6課(阅读一)</span><span class="toc-chip-unit">第二单元 第6課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p65"><span class="toc-chip-lbl">P65 第6課(阅读二)</span><span class="toc-chip-unit">第二单元 第6課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p66"><span class="toc-chip-lbl">P66 第6課(阅读写作)</span><span class="toc-chip-unit">第二单元 第6課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p67"><span class="toc-chip-lbl">P67 第6課(写作听说)</span><span class="toc-chip-unit">第二单元 第6課</span></a><a class="toc-page-chip" href="unit2.html#sheet-p68"><span class="toc-chip-lbl">P68 单元练习(听力)</span><span class="toc-chip-unit">第二单元 单元练习</span></a><a class="toc-page-chip" href="unit2.html#sheet-p69"><span class="toc-chip-lbl">P69 单元练习</span><span class="toc-chip-unit">第二单元 单元练习</span></a><a class="toc-page-chip" href="unit2.html#sheet-p70"><span class="toc-chip-lbl">P70 单元练习</span><span class="toc-chip-unit">第二单元 单元练习</span></a><a class="toc-page-chip" href="unit2.html#sheet-p71"><span class="toc-chip-lbl">P71 单元练习(阅读一)</span><span class="toc-chip-unit">第二单元 单元练习</span></a><a class="toc-page-chip" href="unit2.html#sheet-p72"><span class="toc-chip-lbl">P72 单元练习(阅读二)</span><span class="toc-chip-unit">第二单元 单元练习</span></a><a class="toc-page-chip" href="unit2.html#sheet-p73"><span class="toc-chip-lbl">P73 单元练习(写作)</span><span class="toc-chip-unit">第二单元 单元练习</span></a></div>
+        </div>
+        <div class="toc-mod-group">
+          <div class="toc-mod-hdr">
+            <h3>期末练习（第 1 課—第 6 課） <small>P74–P81（8页）</small></h3>
+            <a href="midterm.html" class="toc-open-link">打开整册连读 →</a>
+          </div>
+          <div class="toc-chip-grid"><a class="toc-page-chip" href="midterm.html#sheet-p74"><span class="toc-chip-lbl">P74 期末练习(听力)</span><span class="toc-chip-unit">期末练习（第1課—第6課）</span></a><a class="toc-page-chip" href="midterm.html#sheet-p75"><span class="toc-chip-lbl">P75 期末练习(词汇)</span><span class="toc-chip-unit">期末练习（第1課—第6課）</span></a><a class="toc-page-chip" href="midterm.html#sheet-p76"><span class="toc-chip-lbl">P76 期末练习(助词·单选)</span><span class="toc-chip-unit">期末练习（第1課—第6課）</span></a><a class="toc-page-chip" href="midterm.html#sheet-p77"><span class="toc-chip-lbl">P77 期末练习(单选续)</span><span class="toc-chip-unit">期末练习（第1課—第6課）</span></a><a class="toc-page-chip" href="midterm.html#sheet-p78"><span class="toc-chip-lbl">P78 期末练习(词形·阅读一)</span><span class="toc-chip-unit">期末练习（第1課—第6課）</span></a><a class="toc-page-chip" href="midterm.html#sheet-p79"><span class="toc-chip-lbl">P79 期末练习(阅读二)</span><span class="toc-chip-unit">期末练习（第1課—第6課）</span></a><a class="toc-page-chip" href="midterm.html#sheet-p80"><span class="toc-chip-lbl">P80 期末练习(阅读简答)</span><span class="toc-chip-unit">期末练习（第1課—第6課）</span></a><a class="toc-page-chip" href="midterm.html#sheet-p81"><span class="toc-chip-lbl">P81 期末练习(写作)</span><span class="toc-chip-unit">期末练习（第1課—第6課）</span></a></div>
+        </div>
+        <div class="toc-mod-group">
+          <div class="toc-mod-hdr">
+            <h3>第三单元　责任担当 <small>P82–P120（39页）</small></h3>
+            <a href="unit3.html" class="toc-open-link">打开整册连读 →</a>
+          </div>
+          <div class="toc-chip-grid"><a class="toc-page-chip" href="unit3.html#sheet-p82"><span class="toc-chip-lbl">P82 第7課</span><span class="toc-chip-unit">第三单元 第7課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p83"><span class="toc-chip-lbl">P83 第7課</span><span class="toc-chip-unit">第三单元 第7課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p84"><span class="toc-chip-lbl">P84 第7課</span><span class="toc-chip-unit">第三单元 第7課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p85"><span class="toc-chip-lbl">P85 第7課(翻译·听力)</span><span class="toc-chip-unit">第三单元 第7課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p86"><span class="toc-chip-lbl">P86 第7課(听力续)</span><span class="toc-chip-unit">第三单元 第7課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p87"><span class="toc-chip-lbl">P87 第7課(单选·语法填空)</span><span class="toc-chip-unit">第三单元 第7課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p88"><span class="toc-chip-lbl">P88 第7課(阅读一)</span><span class="toc-chip-unit">第三单元 第7課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p89"><span class="toc-chip-lbl">P89 第7課(阅读二)</span><span class="toc-chip-unit">第三单元 第7課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p90"><span class="toc-chip-lbl">P90 第7課(阅读简答)</span><span class="toc-chip-unit">第三单元 第7課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p91"><span class="toc-chip-lbl">P91 第7課(简答·写作)</span><span class="toc-chip-unit">第三单元 第7課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p92"><span class="toc-chip-lbl">P92 第7課(口语复述)</span><span class="toc-chip-unit">第三单元 第7課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p93"><span class="toc-chip-lbl">P93 第8課</span><span class="toc-chip-unit">第三单元 第8課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p94"><span class="toc-chip-lbl">P94 第8課</span><span class="toc-chip-unit">第三单元 第8課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p95"><span class="toc-chip-lbl">P95 第8課</span><span class="toc-chip-unit">第三单元 第8課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p96"><span class="toc-chip-lbl">P96 第8課(翻译·听力)</span><span class="toc-chip-unit">第三单元 第8課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p97"><span class="toc-chip-lbl">P97 第8課(听力续)</span><span class="toc-chip-unit">第三单元 第8課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p98"><span class="toc-chip-lbl">P98 第8課(单选·语法填空)</span><span class="toc-chip-unit">第三单元 第8課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p99"><span class="toc-chip-lbl">P99 第8課(阅读一)</span><span class="toc-chip-unit">第三单元 第8課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p100"><span class="toc-chip-lbl">P100 第8課(阅读二)</span><span class="toc-chip-unit">第三单元 第8課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p101"><span class="toc-chip-lbl">P101 第8課(阅读简答)</span><span class="toc-chip-unit">第三单元 第8課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p102"><span class="toc-chip-lbl">P102 第8課(简答·写作)</span><span class="toc-chip-unit">第三单元 第8課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p103"><span class="toc-chip-lbl">P103 第8課(口语复述)</span><span class="toc-chip-unit">第三单元 第8課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p104"><span class="toc-chip-lbl">P104 第9課</span><span class="toc-chip-unit">第三单元 第9課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p105"><span class="toc-chip-lbl">P105 第9課</span><span class="toc-chip-unit">第三单元 第9課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p106"><span class="toc-chip-lbl">P106 第9課</span><span class="toc-chip-unit">第三单元 第9課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p107"><span class="toc-chip-lbl">P107 第9課(翻译·听力)</span><span class="toc-chip-unit">第三单元 第9課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p108"><span class="toc-chip-lbl">P108 第9課(听力续)</span><span class="toc-chip-unit">第三单元 第9課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p109"><span class="toc-chip-lbl">P109 第9課(单选·语法填空)</span><span class="toc-chip-unit">第三单元 第9課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p110"><span class="toc-chip-lbl">P110 第9課(阅读一)</span><span class="toc-chip-unit">第三单元 第9課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p111"><span class="toc-chip-lbl">P111 第9課(阅读二)</span><span class="toc-chip-unit">第三单元 第9課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p112"><span class="toc-chip-lbl">P112 第9課(阅读简答)</span><span class="toc-chip-unit">第三单元 第9課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p113"><span class="toc-chip-lbl">P113 第9課(写作·口答)</span><span class="toc-chip-unit">第三单元 第9課</span></a><a class="toc-page-chip" href="unit3.html#sheet-p114"><span class="toc-chip-lbl">P114 单元练习(听力)</span><span class="toc-chip-unit">第三单元 单元练习</span></a><a class="toc-page-chip" href="unit3.html#sheet-p115"><span class="toc-chip-lbl">P115 单元练习(词汇)</span><span class="toc-chip-unit">第三单元 单元练习</span></a><a class="toc-page-chip" href="unit3.html#sheet-p116"><span class="toc-chip-lbl">P116 单元练习(单选)</span><span class="toc-chip-unit">第三单元 单元练习</span></a><a class="toc-page-chip" href="unit3.html#sheet-p117"><span class="toc-chip-lbl">P117 单元练习(词形·阅读一)</span><span class="toc-chip-unit">第三单元 单元练习</span></a><a class="toc-page-chip" href="unit3.html#sheet-p118"><span class="toc-chip-lbl">P118 单元练习(阅读二)</span><span class="toc-chip-unit">第三单元 单元练习</span></a><a class="toc-page-chip" href="unit3.html#sheet-p119"><span class="toc-chip-lbl">P119 单元练习(阅读简答)</span><span class="toc-chip-unit">第三单元 单元练习</span></a><a class="toc-page-chip" href="unit3.html#sheet-p120"><span class="toc-chip-lbl">P120 单元练习(写作)</span><span class="toc-chip-unit">第三单元 单元练习</span></a></div>
+        </div>
+        <div class="toc-mod-group">
+          <div class="toc-mod-hdr">
+            <h3>第四单元　人与自然 <small>P121–P158（38页）</small></h3>
+            <a href="unit4.html" class="toc-open-link">打开整册连读 →</a>
+          </div>
+          <div class="toc-chip-grid"><a class="toc-page-chip" href="unit4.html#sheet-p121"><span class="toc-chip-lbl">P121 第10課</span><span class="toc-chip-unit">第四单元 第10課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p122"><span class="toc-chip-lbl">P122 第10課</span><span class="toc-chip-unit">第四单元 第10課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p123"><span class="toc-chip-lbl">P123 第10課</span><span class="toc-chip-unit">第四单元 第10課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p124"><span class="toc-chip-lbl">P124 第10課(翻译·听力)</span><span class="toc-chip-unit">第四单元 第10課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p125"><span class="toc-chip-lbl">P125 第10課(听力二三)</span><span class="toc-chip-unit">第四单元 第10課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p126"><span class="toc-chip-lbl">P126 第10課(单选·语法填空)</span><span class="toc-chip-unit">第四单元 第10課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p127"><span class="toc-chip-lbl">P127 第10課(阅读一)</span><span class="toc-chip-unit">第四单元 第10課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p128"><span class="toc-chip-lbl">P128 第10課(阅读二)</span><span class="toc-chip-unit">第四单元 第10課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p129"><span class="toc-chip-lbl">P129 第10課(阅读简答)</span><span class="toc-chip-unit">第四单元 第10課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p130"><span class="toc-chip-lbl">P130 第10課(简答·写作)</span><span class="toc-chip-unit">第四单元 第10課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p131"><span class="toc-chip-lbl">P131 第10課(口语问答)</span><span class="toc-chip-unit">第四单元 第10課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p132"><span class="toc-chip-lbl">P132 第11課</span><span class="toc-chip-unit">第四单元 第11課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p133"><span class="toc-chip-lbl">P133 第11課</span><span class="toc-chip-unit">第四单元 第11課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p134"><span class="toc-chip-lbl">P134 第11課</span><span class="toc-chip-unit">第四单元 第11課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p135"><span class="toc-chip-lbl">P135 第11課(翻译·听力)</span><span class="toc-chip-unit">第四单元 第11課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p136"><span class="toc-chip-lbl">P136 第11課(听力·单选)</span><span class="toc-chip-unit">第四单元 第11課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p137"><span class="toc-chip-lbl">P137 第11課(单选·完形)</span><span class="toc-chip-unit">第四单元 第11課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p138"><span class="toc-chip-lbl">P138 第11課(阅读一)</span><span class="toc-chip-unit">第四单元 第11課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p139"><span class="toc-chip-lbl">P139 第11課(阅读二)</span><span class="toc-chip-unit">第四单元 第11課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p140"><span class="toc-chip-lbl">P140 第11課(简答·写作)</span><span class="toc-chip-unit">第四单元 第11課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p141"><span class="toc-chip-lbl">P141 第11課(写作·口语)</span><span class="toc-chip-unit">第四单元 第11課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p142"><span class="toc-chip-lbl">P142 第12課</span><span class="toc-chip-unit">第四单元 第12課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p143"><span class="toc-chip-lbl">P143 第12課</span><span class="toc-chip-unit">第四单元 第12課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p144"><span class="toc-chip-lbl">P144 第12課</span><span class="toc-chip-unit">第四单元 第12課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p145"><span class="toc-chip-lbl">P145 第12課(翻译·听力)</span><span class="toc-chip-unit">第四单元 第12課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p146"><span class="toc-chip-lbl">P146 第12課(听力·单选)</span><span class="toc-chip-unit">第四单元 第12課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p147"><span class="toc-chip-lbl">P147 第12課(单选·完形)</span><span class="toc-chip-unit">第四单元 第12課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p148"><span class="toc-chip-lbl">P148 第12課(阅读一)</span><span class="toc-chip-unit">第四单元 第12課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p149"><span class="toc-chip-lbl">P149 第12課(阅读二)</span><span class="toc-chip-unit">第四单元 第12課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p150"><span class="toc-chip-lbl">P150 第12課(阅读4R)</span><span class="toc-chip-unit">第四单元 第12課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p151"><span class="toc-chip-lbl">P151 第12課(写作·口语)</span><span class="toc-chip-unit">第四单元 第12課</span></a><a class="toc-page-chip" href="unit4.html#sheet-p152"><span class="toc-chip-lbl">P152 第四单元练习</span><span class="toc-chip-unit">第四单元 单元练习</span></a><a class="toc-page-chip" href="unit4.html#sheet-p153"><span class="toc-chip-lbl">P153 第四单元练习(词汇)</span><span class="toc-chip-unit">第四单元 单元练习</span></a><a class="toc-page-chip" href="unit4.html#sheet-p154"><span class="toc-chip-lbl">P154 第四单元练习(助词·单选)</span><span class="toc-chip-unit">第四单元 单元练习</span></a><a class="toc-page-chip" href="unit4.html#sheet-p155"><span class="toc-chip-lbl">P155 第四单元练习(词形·完形)</span><span class="toc-chip-unit">第四单元 单元练习</span></a><a class="toc-page-chip" href="unit4.html#sheet-p156"><span class="toc-chip-lbl">P156 第四单元练习(阅读海报)</span><span class="toc-chip-unit">第四单元 单元练习</span></a><a class="toc-page-chip" href="unit4.html#sheet-p157"><span class="toc-chip-lbl">P157 第四单元练习(阅读死海)</span><span class="toc-chip-unit">第四单元 单元练习</span></a><a class="toc-page-chip" href="unit4.html#sheet-p158"><span class="toc-chip-lbl">P158 第四单元练习(简答·写作)</span><span class="toc-chip-unit">第四单元 单元练习</span></a></div>
+        </div>
+        <div class="toc-mod-group">
+          <div class="toc-mod-hdr">
+            <h3>期末练习（第 7 課—第 12 課） <small>P159–P166（8页）</small></h3>
+            <a href="final.html" class="toc-open-link">打开整册连读 →</a>
+          </div>
+          <div class="toc-chip-grid"><a class="toc-page-chip" href="final.html#sheet-p159"><span class="toc-chip-lbl">P159 期末练习(听力)</span><span class="toc-chip-unit">期末练习（第7課—第12課）</span></a><a class="toc-page-chip" href="final.html#sheet-p160"><span class="toc-chip-lbl">P160 期末练习(词汇·助词)</span><span class="toc-chip-unit">期末练习（第7課—第12課）</span></a><a class="toc-page-chip" href="final.html#sheet-p161"><span class="toc-chip-lbl">P161 期末练习(语法单选)</span><span class="toc-chip-unit">期末练习（第7課—第12課）</span></a><a class="toc-page-chip" href="final.html#sheet-p162"><span class="toc-chip-lbl">P162 期末练习(语法单选续)</span><span class="toc-chip-unit">期末练习（第7課—第12課）</span></a><a class="toc-page-chip" href="final.html#sheet-p163"><span class="toc-chip-lbl">P163 期末练习(词形·完形)</span><span class="toc-chip-unit">期末练习（第7課—第12課）</span></a><a class="toc-page-chip" href="final.html#sheet-p164"><span class="toc-chip-lbl">P164 期末练习(阅读通知)</span><span class="toc-chip-unit">期末练习（第7課—第12課）</span></a><a class="toc-page-chip" href="final.html#sheet-p165"><span class="toc-chip-lbl">P165 期末练习(阅读简答)</span><span class="toc-chip-unit">期末练习（第7課—第12課）</span></a><a class="toc-page-chip" href="final.html#sheet-p166"><span class="toc-chip-lbl">P166 期末练习(写作)</span><span class="toc-chip-unit">期末练习（第7課—第12課）</span></a></div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+      2025人教版《义务教育教科书 同步练习 日语 八年级》（ISBN 978-7-107-40268-5）全册 1:1 矢量高清重排 · 语境振假名 + 原声听力点播 + 附录校勘语法详解
+    </footer>
+  </main>
+
+  
+  <div class="gsearch-backdrop" id="gsearch-backdrop" onclick="if(event.target===this)closeGlobalSearch()">
+    <div class="gsearch-dialog" role="dialog" aria-modal="true" aria-label="全书172页全文检索">
+      <div class="gsearch-head">
+        <span>🔍</span>
+        <input type="search" id="gsearch-input" class="gsearch-input" placeholder="输入日语汉字、假名读音、语法知识点、题干关键词或页码（如：夏休み / おもいで / 授受 / ウイルス / P82）..." oninput="runGlobalSearch(this.value)">
+        <button type="button" class="gsearch-close" onclick="closeGlobalSearch()">关闭 Esc</button>
+      </div>
+      <div class="gsearch-results" id="gsearch-results"></div>
+    </div>
+  </div>
+
+  <script src="search-index.js"></script>
+</body>
+</html>
